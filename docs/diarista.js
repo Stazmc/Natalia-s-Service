@@ -27,5 +27,5 @@ document.getElementById('formDiarista').addEventListener('submit', function(even
 });
 
 document.getElementById('btnEnviarZap').addEventListener('click', function() {
-    window.open(`https://wa.me/5531981063970?text=${textoWhatsApp}`, '_blank');
+    window.open(`https://wa.me/5531986672594?text=${textoWhatsApp}`, '_blank');
 });
