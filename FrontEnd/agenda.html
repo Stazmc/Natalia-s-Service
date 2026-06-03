@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda Online - Portal Natália</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Agendamento Online</h1>
+        <p>Escolha o serviço, a data e um horário disponível.</p>
+        <a href="index.html" style="color: white; text-decoration: underline; margin-top: 10px; display: inline-block;">⬅ Voltar para a Página Inicial</a>
+    </header>
+
+    <div class="container">
+        <div class="form-container" style="max-width: 600px;">
+            <h2>Selecione seu Horário</h2>
+            
+            <form id="formAgenda">
+                <label for="servicoAgenda">1. Qual serviço você deseja?</label>
+                <select id="servicoAgenda" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 20px;" required>
+                    <option value="" disabled selected>Selecione o serviço...</option>
+                    <option value="Manicure">Manicure (Duração: 1 hora)</option>
+                    <option value="Baba">Babá (Duração flexível - Mínimo 1h)</option>
+                    <option value="Diarista">Diarista (Duração flexível - Mínimo 1h)</option>
+                </select>
+
+                <label for="dataAgenda">2. Escolha a Data:</label>
+                <input type="date" id="dataAgenda" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 20px;" required>
+
+                <label>3. Horários Disponíveis:</label>
+                <p id="avisoHorarios" style="font-size: 0.9em; color: #666; margin-top: 0;">Selecione uma data para ver os horários.</p>
+                
+                <div id="gridHorarios" class="horarios-grid"></div>
+
+                <input type="hidden" id="horarioSelecionado" required>
+
+                <button type="submit" id="btnConfirmarAgenda" class="btn-whatsapp" style="border: none; width: 100%; cursor: pointer; margin-top: 25px; display: none;">
+                    Confirmar Agendamento
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>Atendimento em: Beco Dom Bosco, 17 - Nova Contagem - Contagem/MG</p>
+    </footer>
+
+    <script src="agenda.js"></script>
+</body>
+</html>

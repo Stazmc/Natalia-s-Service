@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manicure - Portal Natália</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Serviço de Manicure</h1>
+        <p>Unhas simples e com carinho. Esmaltação que dura!</p>
+        <a href="index.html" style="color: white; text-decoration: underline; margin-top: 10px; display: inline-block;">⬅ Voltar para a Página Inicial</a>
+    </header>
+
+    <div class="container">
+        <div class="form-container">
+            <div id="areaFormulario">
+                <h2>Agende seu horário</h2>
+                <form id="formManicure">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" required>
+
+                    <label for="telefone">Telefone (WhatsApp):</label>
+                    <input type="tel" id="telefone" required>
+
+                    <label for="mao">Fazer a Mão? (R$ 25,00)</label>
+                    <select id="mao" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 12px;">
+                        <option value="Sim">Sim</option>
+                        <option value="Não">Não</option>
+                    </select>
+
+                    <label for="pe">Fazer o Pé? (R$ 30,00)</label>
+                    <select id="pe" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 12px;">
+                        <option value="Sim">Sim</option>
+                        <option value="Não">Não</option>
+                    </select>
+
+                    <label for="adesivo">Colocar Adesivo no Pé? (+ R$ 2,00)</label>
+                    <select id="adesivo" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 12px;">
+                        <option value="Não">Não</option>
+                        <option value="Sim">Sim</option>
+                    </select>
+
+                    <label for="data">Data Desejada:</label>
+                    <input type="date" id="data" required>
+
+                    <label for="horario">Horário Desejado:</label>
+                    <input type="time" id="horario" required>
+
+                    <button type="submit" class="btn-whatsapp" style="border: none; width: 100%; cursor: pointer;">Calcular e Revisar Pedido</button>
+                </form>
+            </div>
+
+            <div id="areaConfirmacao" class="confirmacao-box">
+                <h3>✔ Tudo certo, <span id="confirmaNome"></span>!</h3>
+                <p>Revise o valor total dos serviços selecionados abaixo antes de enviar.</p>
+                
+                <div class="valor-destaque" id="valorCalculado"></div>
+                
+                <button id="btnEnviarZap" class="btn-whatsapp" style="border: none; width: 100%; cursor: pointer;">Confirmar e Enviar (WhatsApp)</button>
+                <button onclick="location.reload()" style="margin-top: 15px; background: none; border: none; color: #666; text-decoration: underline; cursor: pointer;">Corrigir dados</button>
+            </div>
+        </div>
+    </div>
+    <footer><p>Atendimento em: Beco Dom Bosco, 17 - Nova Contagem - Contagem/MG</p></footer>
+    <script src="manicure.js"></script>
+</body>
+</html>

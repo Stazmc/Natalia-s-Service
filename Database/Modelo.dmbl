@@ -1,0 +1,50 @@
+Table clientes {
+    id int [pk]
+    nome varchar
+    descricao text
+    telefone varchar
+    email varchar
+}
+
+Table servicos {
+    id int [pk]
+    nome varchar
+    descricao text
+    preco decimal
+    duracao_minutos int
+
+}
+
+Table agendamentos {
+    id int [pk]
+    cliente_id int
+    servico_id int
+    data date 
+    hora time
+    status varchar
+
+}
+
+
+
+Table endereco_cliente {
+    id int [pk]
+    cliente_id int
+    rua varchar
+    numero varchar
+    bairro varchar
+    cidade varchar
+}
+Table pagamento {
+    id int [pk]
+    agendamento_id int 
+    valor decimal
+    forma_pagamento varchar
+    status varchar
+}
+
+//ligação entre as tabelas
+Ref: agendamentos.cliente_id > clientes.id
+Ref: agendamentos.servico_id > servicos.id
+Ref: endereco_cliente.cliente_id > clientes.id
+Ref: pagamento.agendamento_id > agendamentos.id

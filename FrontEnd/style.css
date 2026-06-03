@@ -1,0 +1,295 @@
+/* Estilos modernos e responsivos */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background-color: #f8f9fa; 
+    color: #333; 
+}
+
+/* Banner Principal */
+header { 
+    background: linear-gradient(135deg, #ffb6c1 0%, #ff8da1 100%);
+    color: #fff; 
+    text-align: center; 
+    padding: 80px 20px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header h1 { 
+    margin: 0; 
+    font-size: 3em; 
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2); 
+}
+
+header p { 
+    font-size: 1.3em; 
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* Estrutura Central */
+.container { 
+    max-width: 1100px; 
+    margin: 40px auto; 
+    padding: 0 20px; 
+    text-align: center; 
+}
+
+h2 { 
+    color: #d94879; 
+    margin-bottom: 30px;
+    font-size: 2em;
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    width: 50%;
+    height: 3px;
+    background: #ffb6c1;
+    position: absolute;
+    bottom: -10px;
+    left: 25%;
+}
+
+/* Grid de Serviços */
+.servicos-grid { 
+    display: flex; 
+    gap: 30px; 
+    justify-content: center; 
+    flex-wrap: wrap; 
+    margin-top: 40px; 
+}
+
+.card { 
+    background: white; 
+    padding: 30px; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+    width: 320px; 
+    border-top: 6px solid #ffb6c1; 
+    transition: transform 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card .icon {
+    font-size: 3em;
+    color: #ffb6c1;
+    margin-bottom: 15px;
+}
+
+.card h3 { 
+    color: #444; 
+    margin: 10px 0; 
+}
+
+.card p {
+    color: #666;
+    font-size: 0.95em;
+    flex-grow: 1;
+}
+
+/* Calculadora nos Cards */
+.calculadora {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px dashed #eee;
+    text-align: left;
+}
+
+.calculadora label {
+    display: block;
+    font-size: 0.85em;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.input-calc, .select-calc {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.total-box {
+    font-weight: bold;
+    color: #d94879;
+    font-size: 1.1em;
+}
+
+/* Depoimentos */
+.depoimentos { 
+    background: #fff; 
+    padding: 40px; 
+    margin-top: 60px; 
+    border-radius: 15px; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05); 
+}
+
+.citacao-box {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 4px solid #ffb6c1;
+    background: #fffafa;
+    text-align: left;
+}
+
+.citacao { 
+    font-style: italic; 
+    color: #555; 
+    margin-bottom: 5px; 
+    font-size: 1.1em;
+}
+
+.autor {
+    font-weight: bold;
+    color: #d94879;
+    font-size: 0.9em;
+}
+
+/* Botão WhatsApp */
+.btn-whatsapp { 
+    display: inline-block; 
+    background-color: #25D366; 
+    color: white; 
+    padding: 18px 40px; 
+    text-decoration: none; 
+    border-radius: 50px; 
+    font-weight: bold; 
+    font-size: 1.2em; 
+    margin-top: 40px; 
+    transition: 0.3s; 
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.btn-whatsapp:hover { 
+    background-color: #1ebe57; 
+    transform: scale(1.05);
+}
+
+/* Rodapé */
+footer { 
+    text-align: center; 
+    padding: 40px 20px; 
+    background: #333; 
+    color: white; 
+    margin-top: 60px; 
+    font-size: 0.95em; 
+}
+
+footer p {
+    margin: 10px 0;
+}
+
+footer a:hover {
+    text-decoration: underline !important;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    header h1 { font-size: 2em; }
+    .card { width: 100%; }
+}
+
+/* --- ESTILOS DO FORMULÁRIO DE AGENDAMENTO --- */
+.form-container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+.form-container h2 {
+    text-align: center;
+    margin-top: 0;
+}
+.form-container p {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #666;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px; /* Espaço entre os campos */
+}
+label {
+    font-weight: bold;
+    color: #444;
+    font-size: 0.9em;
+}
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    width: 100%;
+    box-sizing: border-box; /* Impede que o campo vaze da tela */
+}
+input:focus {
+    outline: none;
+    border-color: #ffb6c1;
+}
+/* --- TELA DE CONFIRMAÇÃO E ALERTAS --- */
+.confirmacao-box { display: none; text-align: center; padding: 10px; }
+.confirmacao-box h3 { color: #25D366; margin-top: 0; }
+.valor-destaque { font-size: 1.5em; font-weight: bold; color: #d94879; margin: 20px 0; border-top: 1px solid #ccc; border-bottom: 1px solid #ccc; padding: 15px 0; }
+.alerta { background: #fff3cd; color: #856404; padding: 12px; border-radius: 5px; font-size: 0.9em; margin-bottom: 15px; border-left: 4px solid #ffeeba; }
+
+/* --- ESTILOS DA AGENDA DE HORÁRIOS --- */
+.horarios-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.horario-btn {
+    padding: 10px 15px;
+    border: 2px solid #25D366;
+    background-color: white;
+    color: #25D366;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 1 1 calc(33.333% - 10px); /* 3 colunas */
+    text-align: center;
+}
+
+.horario-btn:hover {
+    background-color: #e8f9ed;
+}
+
+/* Quando o cliente clica no horário livre */
+.horario-btn.selecionado {
+    background-color: #25D366;
+    color: white;
+}
+
+/* Quando o horário já está reservado no Banco de Dados/Google Calendar */
+.horario-btn.ocupado {
+    border-color: #ccc;
+    background-color: #f1f1f1;
+    color: #999;
+    cursor: not-allowed;
+    text-decoration: line-through;
+}
+.horario-btn.ocupado:hover {
+    background-color: #f1f1f1;
+}
+.whatsapp-float {
+    position: fixed; bottom: 20px; right: 20px;
+    background-color: #25d366; color: white;
+    border-radius: 50%; padding: 15px; z-index: 1000;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviço de Diarista - Portal Natália</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Serviço de Diarista</h1>
+        <p>Deixe o trabalho pesado comigo e sua casa brilhando.</p>
+        <a href="index.html" style="color: white; text-decoration: underline; margin-top: 10px; display: inline-block;">⬅ Voltar para a Página Inicial</a>
+    </header>
+
+    <div class="container">
+        <div class="form-container">
+            <div id="areaFormulario">
+                <h2>Faça seu orçamento</h2>
+                <form id="formDiarista">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" required>
+
+                    <label for="telefone">Telefone (WhatsApp):</label>
+                    <input type="tel" id="telefone" required>
+
+                    <label for="endereco">Endereço Completo:</label>
+                    <input type="text" id="endereco" required>
+
+                    <label for="tamanho">Tamanho da Casa:</label>
+                    <select id="tamanho" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 12px;" required>
+                        <option value="" disabled selected>Selecione...</option>
+                        <option value="Casa Pequena">Casa Pequena (R$ 120 a R$ 140)</option>
+                        <option value="Casa Média">Casa Média (R$ 150 a R$ 170)</option>
+                        <option value="Casa Grande">Casa Grande (R$ 180 a R$ 200+)</option>
+                    </select>
+
+                    <label for="quartos">Quantidade de Quartos:</label>
+                    <input type="number" id="quartos" min="1" required>
+
+                    <label for="banheiros">Quantidade de Banheiros:</label>
+                    <input type="number" id="banheiros" min="1" required>
+
+                    <label for="quintal">Possui Quintal para lavar?</label>
+                    <select id="quintal" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 12px;">
+                        <option value="Não">Não</option>
+                        <option value="Sim, quintal pequeno">Sim, pequeno</option>
+                        <option value="Sim, quintal grande">Sim, grande</option>
+                    </select>
+
+                    <label for="animais">Tem animais de estimação?</label>
+                    <input type="text" id="animais" placeholder="Ex: Não / Sim, 1 gato" required>
+
+                    <button type="submit" class="btn-whatsapp" style="border: none; width: 100%; cursor: pointer;">Calcular e Revisar Pedido</button>
+                </form>
+            </div>
+
+            <div id="areaConfirmacao" class="confirmacao-box">
+                <h3>✔ Tudo certo, <span id="confirmaNome"></span>!</h3>
+                <p>Revise a estimativa baseada no tamanho do seu imóvel. O valor exato será confirmado pela Natália.</p>
+                
+                <div class="valor-destaque" id="valorCalculado"></div>
+                
+                <button id="btnEnviarZap" class="btn-whatsapp" style="border: none; width: 100%; cursor: pointer;">Confirmar e Enviar (WhatsApp)</button>
+                <button onclick="location.reload()" style="margin-top: 15px; background: none; border: none; color: #666; text-decoration: underline; cursor: pointer;">Corrigir dados</button>
+            </div>
+        </div>
+    </div>
+    <footer><p>Atendimento em: Beco Dom Bosco, 17 - Nova Contagem - Contagem/MG</p></footer>
+    <script src="diarista.js"></script>
+</body>
+</html>

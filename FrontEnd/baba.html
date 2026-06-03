@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviço de Babá - Portal Natália</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Serviço de Babá</h1>
+        <p>Cuidando das crianças com responsabilidade e carinho.</p>
+        <a href="index.html" style="color: white; text-decoration: underline; margin-top: 10px; display: inline-block;">⬅ Voltar para a Página Inicial</a>
+    </header>
+
+    <div class="container">
+        <div class="form-container">
+            <div id="areaFormulario">
+                <h2>Agende seu horário</h2>
+                <div class="alerta"><strong>Aviso:</strong> É obrigatório informar com antecedência o dia e horário desejados. O atendimento ocorre na residência da família.</div>
+                
+                <form id="formBaba">
+                    <label for="nome">Seu Nome:</label>
+                    <input type="text" id="nome" required>
+
+                    <label for="telefone">Telefone (WhatsApp):</label>
+                    <input type="tel" id="telefone" required>
+
+                    <label for="endereco">Endereço Completo:</label>
+                    <input type="text" id="endereco" required>
+
+                    <label for="qtdCriancas">Quantidade de Crianças:</label>
+                    <input type="number" id="qtdCriancas" min="1" required>
+
+                    <label for="idades">Idades das Crianças:</label>
+                    <input type="text" id="idades" required>
+
+                    <label for="periodo">Período de Contratação:</label>
+                    <select id="periodo" style="padding: 12px; border: 1px solid #ccc; border-radius: 5px; width: 100%; margin-bottom: 12px;" required>
+                        <option value="1 Dia">1 Dia (Diária) - R$ 100,00</option>
+                        <option value="1 Semana">1 Semana - R$ 120 a R$ 140</option>
+                        <option value="2 Semanas">2 Semanas - R$ 150 a R$ 170</option>
+                        <option value="4 Semanas">4 Semanas - R$ 180 a R$ 200+</option>
+                        <option value="1 Mês">1 Mês (Mensal) - R$ 500,00</option>
+                    </select>
+
+                    <label for="data">Data Desejada:</label>
+                    <input type="date" id="data" required style="margin-bottom: 5px;">
+                    
+                    <label for="horario">Horário de Início:</label>
+                    <input type="time" id="horario" required>
+
+                    <button type="submit" class="btn-whatsapp" style="border: none; width: 100%; cursor: pointer;">Calcular e Revisar Pedido</button>
+                </form>
+            </div>
+
+            <div id="areaConfirmacao" class="confirmacao-box">
+                <h3>✔ Tudo certo, <span id="confirmaNome"></span>!</h3>
+                <p>Revise o valor abaixo. Valores com variação serão confirmados pela Natália após o envio da solicitação.</p>
+                
+                <div class="valor-destaque" id="valorCalculado"></div>
+                
+                <button id="btnEnviarZap" class="btn-whatsapp" style="border: none; width: 100%; cursor: pointer;">Confirmar e Enviar (WhatsApp)</button>
+                <button onclick="location.reload()" style="margin-top: 15px; background: none; border: none; color: #666; text-decoration: underline; cursor: pointer;">Corrigir dados</button>
+            </div>
+        </div>
+    </div>
+    <footer><p>Atendimento em: Beco Dom Bosco, 17 - Nova Contagem - Contagem/MG</p></footer>
+    <script src="baba.js"></script>
+</body>
+</html>
